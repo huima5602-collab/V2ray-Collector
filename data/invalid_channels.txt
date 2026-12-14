@@ -1,4 +1,4 @@
-Invalid Telegram Channels — 2026-12-13T12:56:51.196414+00:00
+Invalid Telegram Channels — 2026-12-14T07:49:26.860236+00:00
 
 shaxhabb
 v2ray_443
@@ -29,3 +29,4 @@ azdeltaghalam7
 generalconfing
 rezzonez
 config_free2
+v2ray_dalghak
