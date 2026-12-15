@@ -1,4 +1,4 @@
-Invalid Telegram Channels — 2026-12-14T07:49:26.860236+00:00
+Invalid Telegram Channels — 2026-12-15T10:07:22.524866+00:00
 
 shaxhabb
 v2ray_443
@@ -19,6 +19,7 @@ black_star_vpn
 aghayapple
 vpn_amneziya_hiddify
 themecherie
+v2rayng_cafe
 b_vpn_free
 vaslshiiimm
 drovone
